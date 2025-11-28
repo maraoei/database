@@ -29,7 +29,7 @@ const Header = ({ loginOk }) => {
   return (
     <div id='header'>
       <div className="top">
-        <h1><img src="/mall/logo.png" alt="logo" /></h1>
+        <h1><a href="/"><img src="/mall/logo.png" alt="logo" /></a></h1>
 
         <div className="right">
           <div className="search">
