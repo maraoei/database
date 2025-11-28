@@ -1,0 +1,221 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+figure {
+  width: fit-content;
+  height: fit-content;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#header {
+  width: 100%;
+  padding: 0 16px;
+}
+
+#header .top {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#header .top .right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-transform: uppercase;
+}
+
+#header .top .right .search {
+  display: flex;
+  border-bottom: 1px solid #c9c9c9;
+  padding: 2px;
+}
+
+#header .top .right .search input {
+  border: none;
+}
+
+#header .top .right .login {
+  cursor: pointer;
+}
+
+#header .nav {
+  width: 100%;
+  height: 50px;
+}
+
+#header .nav ul {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+#header .nav ul li {
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+#products {
+  max-width: 1200px;
+  margin: auto;
+  margin-top: 100px;
+  display: grid;
+  gap: 40px 16px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+#products .card {
+  margin: auto;
+}
+
+.card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+}
+
+.card p.title {
+  height: 45px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.card .price {
+  font-size: 14px;
+  text-align: right;
+  font-weight: 500;
+}
+
+.card .new {
+  font-size: 12px;
+  position: absolute;
+  top: 8px;
+  left: 8px;
+}
+
+#login {
+  max-width: 500px;
+  margin: 100px auto;
+  /* background-color: #c9c9c9; */
+  height: 300px;
+}
+
+#login label {
+  display: block;
+  width: 80px;
+  padding-bottom: 8px;
+}
+
+#login input {
+  display: block;
+  width: calc(100% - 80px - 8px);
+  height: 40px;
+  border: none;
+  border-bottom: 1px solid #aaaaaa;
+  background-color: transparent;
+
+}
+
+#login .idpw .id,
+#login .idpw .pw {
+  width: 100%;
+  height: 50px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: end;
+}
+
+#login .idpw button {
+  display: block;
+  width: 80%;
+  height: 40px;
+  margin: auto;
+  margin-top: 40px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+}
+
+#pd {
+  max-width: 1200px;
+  height: fit-content;
+  margin: 100px auto;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+
+#pd .detail {
+  width: 100%;
+  max-width: 480px;
+  height: 600px;
+  padding: 30px 0;
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+
+}
+
+#pd .detail .info {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#pd .detail .info h3 {
+  font-size: 24px;
+}
+
+#pd .detail .info h4 {
+  font-size: 20px;
+}
+
+#pd .detail .info p {
+  font-size: 12px;
+}
+
+#pd .detail .info ul {
+  display: flex;
+  gap: 8px;
+}
+
+#pd .detail .info ul li {
+  font-weight: 500;
+}
+
+#pd .detail button {
+  display: block;
+  width: 300px;
+  height: 32px;
+  background-color: #111;
+  color: #fff;
+  font-size: 12px;
+  border: none;
+}
